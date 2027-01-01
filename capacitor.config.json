@@ -1,0 +1,6 @@
+{
+  "appId": "com.apexformula.racing",
+  "appName": "APEX FORMULA",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
